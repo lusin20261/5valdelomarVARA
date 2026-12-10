@@ -26,8 +26,17 @@ while True:
 
         elif opcion == "3"
         print=("  gracias porusar la calculadora")
-    ()
+         break
 
+         else
+        print("obcion incorepta.intente nuevamente.")
+
+
+
+
+        print("=========================================")
+        print("         hasta pronto")
+        print("==========================================")
 
         
 
