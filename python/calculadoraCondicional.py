@@ -38,13 +38,14 @@ while True:
         num1 =(num1)
         num2 =("ingresa el segundo numero:")
         num2 =(num2)
-
+        print=("el resultado de la dibicion:"num1/num2)
+        
     elif opcion =="5":
         num1 =("ingresa el segundo numero")
         num1 =(num1)
         num2 =("ingresa el segundo numero:")
         num2 =(num2)
-        print=(el resultado es:num)
+        print=("el resultado de la potencia"num1**num2)
  
 
         
